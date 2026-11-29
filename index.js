@@ -21,17 +21,17 @@
 
 
 
-// ---------- lastElementChild ----------
-// const element = document.getElementById("desserts");
-// const lastChild = element.lastElementChild;
-// lastChild.style.backgroundColor = "blue";
+//---------- lastElementChild ----------
+const element = document.getElementById("desserts");
+const lastChild = element.lastElementChild;
+lastChild.style.backgroundColor = "blue";
 
-// const ulElements = document.querySelectorAll("ul");
+const ulElements = document.querySelectorAll("ul");
 
-// ulElements.forEach(ulElement => {
-//   const lastChild = ulElement.lastElementChild;
-//   lastChild.style.backgroundColor = "green";
-// })
+ulElements.forEach(ulElement => {
+  const lastChild = ulElement.lastElementChild;
+  lastChild.style.backgroundColor = "green";
+})
 
 // ---------- nextElementSibling  ----------
 // const element = document.getElementById("ice cream");
@@ -50,14 +50,14 @@
 // parentElement.style.backgroundColor = "lightblue";
 
 
-// ---------- children  ----------
-const element = document.getElementById("desserts");
-const children = element.children;
+// // ---------- children  ----------
+// const element = document.getElementById("desserts");
+// const children = element.children;
 
-// Array.from(children).forEach(child => {
-//   child.style.backgroundColor = "lightgreen";
-// })
+// // Array.from(children).forEach(child => {
+// //   child.style.backgroundColor = "lightgreen";
+// // })
 
-children[0].style.backgroundColor = "lightgreen";
-children[1].style.backgroundColor = "lightgreen";
-children[2].style.backgroundColor = "lightgreen";
+// children[0].style.backgroundColor = "lightgreen";
+// children[1].style.backgroundColor = "lightgreen";
+// children[2].style.backgroundColor = "lightgreen";
